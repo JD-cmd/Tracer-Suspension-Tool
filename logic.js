@@ -27,9 +27,10 @@ export function checkLoad({ rider, passenger, hasPassenger, luggage, unit }, mod
   return { total, totalKg: toKg(total, unit), over: over > 1e-9 ? over : 0 };
 }
 
-/** Nearest row of the unofficial table, kept inside Yamaha's adjustment range. */
+/** Unofficial: Yamaha's standard plus or minus clicks for the load, kept inside Yamaha's range. */
 export function ruleOfThumbClicks(totalKg, model) {
-  const clicks = Math.round(totalKg / model.rearRuleOfThumb.kgPerClick);
+  const { baseKg, kgPerClick } = model.rearRuleOfThumb;
+  const clicks = Math.round(model.rear.standard + (totalKg - baseKg) / kgPerClick);
   return Math.min(model.rear.max, Math.max(model.rear.min, clicks));
 }
 

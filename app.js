@@ -237,6 +237,7 @@ $("f-rear-label").textContent = `Rear preload (${model.rear.min}–${model.rear.
 $("f-front-label").textContent = `Front preload, both legs (${model.front.min}–${model.front.max})`;
 $("manual-link").textContent = model.manual.title;
 $("manual-link").href = model.manual.url;
+$("thumb-link").href = model.rearRuleOfThumb.url;
 // Browsers may restore form fields after a reload; start from a known state.
 $("load-form").reset();
 updateLoad();

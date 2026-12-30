@@ -30,11 +30,9 @@ test("passenger only counts when selected, and is then required", () => {
   assert.equal(load({ rider: "0" }).field, "rider");
   assert.equal(load({ rider: "80", luggage: "x" }).field, "luggage");
 });
-test("rule of thumb reproduces every row and stays in range", () => {
-  for (let n = 1; n <= 24; n++) assert.equal(ruleOfThumbClicks(n * 8.04, m), n);
-  assert.equal(ruleOfThumbClicks(193, m), 24);
-  assert.equal(ruleOfThumbClicks(1, m), 1);
-  assert.equal(ruleOfThumbClicks(88, m), 11);
+test("rule of thumb starts at the standard and stays in range", () => {
+  const cases = [[1, 3], [60, 9], [75, 11], [84, 12], [100, 14], [150, 19], [193, 24], [500, 24]];
+  for (const [kg, clicks] of cases) assert.equal(ruleOfThumbClicks(kg, m), clicks, `${kg} kg`);
 });
 test("broken favourites are rejected", () => {
   const ok = { id: "1", name: "Solo", note: "", front: 2, rear: 11, mode: "A-1" };

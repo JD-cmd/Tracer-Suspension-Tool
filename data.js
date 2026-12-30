@@ -22,9 +22,13 @@ export const MODELS = {
       rear: { bar: "2.9", psi: 42 },
       page: "7-15",
     },
-    // UNOFFICIAL. A table shared by riders, original author unknown. It spreads
-    // the 193 kg maximum load evenly over the 24 rear clicks (8.04 kg each).
-    // The front half of that table is left out: it contradicts Yamaha's standard.
-    rearRuleOfThumb: { kgPerClick: 8.04 },
+    // UNOFFICIAL. From a rider on an Italian Tracer forum: the standard setting
+    // suits a rider of about 75 kg, and each click is worth about 9 kg.
+    // The post only mentions extra clicks; going softer below 75 kg is our extension.
+    rearRuleOfThumb: {
+      baseKg: 75,
+      kgPerClick: 9,
+      url: "https://mt-series.it/forums/topic/25219-tracer-9-gt-come-regolare-precarico-anteriore-e-posteriore/",
+    },
   },
 };

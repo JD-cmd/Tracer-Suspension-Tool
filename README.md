@@ -21,7 +21,7 @@ Maximum load: 193 kg / 425 lb (page 7-15).
 Source: [Yamaha owner's manual BAP-28199-E0](https://cdn2.yamaha-motor.eu/prod/owner-manuals/Motorcycles/PBAP28199E0E.PDF).
 The suspension values and maximum load were also checked against the [2023 GT+ manual](https://cdn2.yamaha-motor.eu/prod/owner-manuals/Motorcycles/PBLG28199E0E.pdf).
 
-Yamaha does not publish preload settings per weight. The app therefore also shows an **unofficial** rear preload rule of thumb, clearly labelled. It comes from a table shared by riders (original author unknown) that spreads the maximum load evenly over the 24 clicks.
+Yamaha does not publish preload settings per weight. The app therefore also shows an **unofficial** rear preload rule of thumb, clearly labelled. It comes from a [rider on an Italian Tracer forum](https://mt-series.it/forums/topic/25219-tracer-9-gt-come-regolare-precarico-anteriore-e-posteriore/): the standard 11 clicks suit about 75 kg, and each click is worth about 9 kg. The app also applies this to lighter loads.
 
 ## Development
 
