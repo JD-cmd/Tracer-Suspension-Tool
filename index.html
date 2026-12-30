@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Tracer 9 GT Suspension Setup</title>
+<meta name="description" content="Preload and damping mode for the 2021–2024 Yamaha Tracer 9 GT, with owner's manual page references. Free, offline, no account.">
+<meta name="theme-color" content="#14201d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#start">Tracer 9 GT <span>Suspension</span></a>
+  <a class="saved-link" href="#saved">Saved <span id="saved-count"></span></a>
+</header>
+
+<main>
+  <noscript><p class="alert">This tool needs JavaScript to run.</p></noscript>
+
+  <section id="start">
+    <h1 tabindex="-1">Set up your suspension for today's ride</h1>
+    <p class="lead">Two questions about your load and the road. You get preload settings, a damping mode and how to set them.</p>
+    <a class="btn" href="#load">Start</a>
+    <div class="fit">
+      <h2>Check your bike first</h2>
+      <p><strong>For:</strong> Yamaha Tracer 9 GT and GT+, 2021–2024, with electronic suspension.</p>
+      <p><strong>Not for:</strong> the standard Tracer 9, the older Tracer 900, or 2025 and newer models.</p>
+    </div>
+  </section>
+
+  <section id="load" hidden>
+    <p class="step">Step 1 of 2</p>
+    <h1 tabindex="-1">What are you carrying?</h1>
+    <form id="load-form" novalidate>
+      <fieldset class="segmented">
+        <legend>Units</legend>
+        <label><input type="radio" name="unit" value="kg" checked><span>kg</span></label>
+        <label><input type="radio" name="unit" value="lb"><span>lb</span></label>
+      </fieldset>
+      <label class="field" for="rider">Rider, including riding gear
+        <span class="input"><input id="rider" inputmode="decimal" autocomplete="off" aria-describedby="load-error"><i data-unit>kg</i></span>
+      </label>
+      <label class="check"><input type="checkbox" id="has-passenger"> I'm taking a passenger</label>
+      <label class="field" for="passenger" id="passenger-field" hidden>Passenger, including riding gear
+        <span class="input"><input id="passenger" inputmode="decimal" autocomplete="off" aria-describedby="load-error"><i data-unit>kg</i></span>
+      </label>
+      <label class="field" for="luggage">Luggage, cases and accessories
+        <span class="input"><input id="luggage" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="load-error"><i data-unit>kg</i></span>
+      </label>
+      <p class="total">Total <output id="total"></output></p>
+      <p class="alert" id="load-error" role="alert" hidden></p>
+      <div class="actions"><button class="btn">Next</button><a class="btn quiet" href="#start">Back</a></div>
+    </form>
+  </section>
+
+  <section id="road" hidden>
+    <p class="step">Step 2 of 2</p>
+    <h1 tabindex="-1">What are the roads like?</h1>
+    <div class="choices">
+      <button class="choice" data-mode="A-1"><strong>Mostly smooth</strong><span>Good tarmac</span></button>
+      <button class="choice" data-mode="A-2"><strong>Mostly rough</strong><span>Bumps, patches and broken tarmac</span></button>
+    </div>
+    <div class="actions"><a class="btn quiet" href="#load">Back</a></div>
+  </section>
+
+  <section id="result" hidden>
+    <h1 tabindex="-1">Your setup</h1>
+    <p class="lead" id="result-summary"></p>
+
+    <article class="card">
+      <p class="tag">From the Yamaha manual</p>
+      <h2>Yamaha standard</h2>
+      <div id="official"></div>
+      <p class="small">Yamaha gives one standard setting. The manual has no preload advice for different weights.</p>
+      <button class="btn" id="save-official">Save this setup</button>
+    </article>
+
+    <article class="card unofficial">
+      <p class="tag">Unofficial, not from Yamaha</p>
+      <h2>Rule of thumb for your load</h2>
+      <div id="thumb"></div>
+      <p class="small">A table shared by riders, source unknown. It spreads the 193 kg maximum load evenly over the 24 rear clicks and is not a tested setting. It is also unclear if it already counts the weight of the side cases. Treat it as a starting point.</p>
+      <button class="btn quiet" id="save-thumb">Save this setup</button>
+    </article>
+
+    <h2>How to set it</h2>
+    <details open>
+      <summary>Rear preload</summary>
+      <ol>
+        <li>Turn the preload knob towards soft until it stops.</li>
+        <li>Turn it towards hard and count the clicks.</li>
+      </ol>
+      <p class="small">The 0 and 1 click positions may be the same. The drawing on manual page 4-34 shows the knob and both directions.</p>
+    </details>
+    <details>
+      <summary>Front preload</summary>
+      <ol>
+        <li>Turn the adjusting nut on one fork leg towards S (soft) until it stops.</li>
+        <li>Turn it towards H (hard) and count the turns.</li>
+        <li>Do exactly the same on the other leg.</li>
+      </ol>
+      <p class="alert">Always set both fork legs the same. Unequal legs can cause poor handling and loss of stability.</p>
+      <p class="small">Take care not to scratch the anodised finish. Manual page 4-33.</p>
+    </details>
+    <details>
+      <summary>Damping mode</summary>
+      <p>Use the MODE switches to select SUS-MODE, then choose A-1 or A-2.</p>
+      <p class="alert">Do not change the suspension mode while the motorcycle is moving.</p>
+      <p class="small">Manual pages 3-4 and 4-4. On the GT+ the menus are different, so check that model's own manual.</p>
+    </details>
+    <details>
+      <summary>Tyre pressure</summary>
+      <div id="tyres"></div>
+    </details>
+    <div class="actions"><a class="btn quiet" href="#load">Change my answers</a></div>
+  </section>
+
+  <section id="saved" hidden>
+    <h1 tabindex="-1">Saved setups</h1>
+    <p class="lead">Stored only in this browser. Clearing your browser data deletes them.</p>
+    <p class="alert" id="storage-error" role="alert" hidden></p>
+    <ul id="saved-list"></ul>
+    <p id="saved-empty">Nothing saved yet. Found a setup you like? Note it here.</p>
+    <div class="actions"><button class="btn" id="add">Add a setup</button></div>
+  </section>
+
+  <section id="edit" hidden>
+    <h1 tabindex="-1">Save a setup</h1>
+    <form id="edit-form" novalidate>
+      <label class="field" for="f-name">Name
+        <span class="input"><input id="f-name" maxlength="60" autocomplete="off" placeholder="Two-up with luggage"></span></label>
+      <label class="field" for="f-rear"><span id="f-rear-label"></span>
+        <span class="input"><input id="f-rear" inputmode="numeric" autocomplete="off"><i>clicks</i></span></label>
+      <label class="field" for="f-front"><span id="f-front-label"></span>
+        <span class="input"><input id="f-front" inputmode="numeric" autocomplete="off"><i>turns</i></span></label>
+      <fieldset class="segmented">
+        <legend>Damping mode</legend>
+        <label><input type="radio" name="f-mode" value="A-1"><span>A-1 Sport</span></label>
+        <label><input type="radio" name="f-mode" value="A-2"><span>A-2 Comfort</span></label>
+      </fieldset>
+      <label class="field" for="f-note">Note (optional)
+        <textarea id="f-note" rows="3" maxlength="500"></textarea></label>
+      <p class="alert" id="edit-error" role="alert" hidden></p>
+      <div class="actions"><button class="btn">Save</button><a class="btn quiet" href="#saved">Cancel</a></div>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>Independent rider project, not affiliated with or endorsed by Yamaha. Always follow the owner's manual for your own motorcycle. You use these settings at your own risk.</p>
+  <p>Source: <a id="manual-link" rel="noopener"></a>. Suspension values and maximum load also match the 2023 GT+ manual.</p>
+  <p>No account, no tracking. What you enter stays on your device.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
