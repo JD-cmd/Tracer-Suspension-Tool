@@ -11,13 +11,15 @@ export function parseWeight(text) {
 }
 
 /** Totals the load in kg, or returns the first problem found. */
-export function checkLoad({ rider, passenger, hasPassenger, luggage, unit }, model) {
+export function checkLoad({ rider, passenger, hasPassenger, luggage, hasBags = false, unit }, model) {
   const r = parseWeight(rider);
   if (r === null || Number.isNaN(r) || r <= 0)
     return { error: "Enter the rider's weight as a number.", field: "rider" };
   const p = hasPassenger ? parseWeight(passenger) : 0;
   if (p === null || Number.isNaN(p) || (hasPassenger && p <= 0))
     return { error: "Enter the passenger's weight as a number.", field: "passenger" };
+  if (hasBags && !parseWeight(luggage))
+    return { error: "Enter what the luggage weighs, including the cases themselves.", field: "luggage" };
   const l = parseWeight(luggage) ?? 0;
   if (Number.isNaN(l)) return { error: "Enter the luggage weight as a number, or leave it empty.", field: "luggage" };
 

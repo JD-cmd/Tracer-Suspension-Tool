@@ -30,6 +30,7 @@ function route(moveFocus = true) {
   if (id === "edit" && !state.draft) id = "saved";
   if (location.hash.slice(1) !== id && location.hash) history.replaceState(null, "", `#${id}`);
 
+  if (id === "load" || id === "result") $(`stage-${id}`).append($("bike"));
   if (id === "result") renderResult();
   if (id === "saved") renderSaved();
   if (id === "edit") fillEditForm();
@@ -42,11 +43,23 @@ addEventListener("hashchange", () => route());
 
 /* ---------- Step 1: load ---------- */
 const weightFields = ["rider", "passenger", "luggage"];
+const bags = { top: "top case", side: "side cases", tank: "tank bag" };
+const chosenBags = () => Object.keys(bags).filter((b) => $(`bag-${b}`).checked);
+const bagText = () => new Intl.ListFormat("en").format(chosenBags().map((b) => bags[b]));
+
+/** The drawing is one element that moves to the screen that needs it. */
+function drawBike() {
+  for (const b of Object.keys(bags)) $("bike").classList.toggle(`has-${b}`, $(`bag-${b}`).checked);
+  $("bag-all").checked = chosenBags().length === Object.keys(bags).length;
+  $("bike-title").textContent = `Side view of a sport touring motorcycle, ${bagText() ? `with ${bagText()}` : "without luggage"}`;
+}
+
 const readLoad = () => checkLoad({
   rider: $("rider").value,
   passenger: $("passenger").value,
   hasPassenger: $("has-passenger").checked,
   luggage: $("luggage").value,
+  hasBags: chosenBags().length > 0,
   unit: state.unit,
 }, model);
 
@@ -75,6 +88,9 @@ $("load-form").addEventListener("input", (e) => {
     }
     document.querySelectorAll("[data-unit]").forEach((n) => { n.textContent = state.unit; });
   }
+  if (e.target.id === "bag-all")
+    for (const b of Object.keys(bags)) $(`bag-${b}`).checked = e.target.checked;
+  drawBike();
   $("passenger-field").hidden = !$("has-passenger").checked;
   updateLoad();
 });
@@ -118,7 +134,7 @@ function renderResult() {
   const mode = model.modes[state.mode];
   const thumb = ruleOfThumbClicks(state.load.totalKg, model);
   $("result-summary").textContent =
-    `${fmt(state.load.total)} ${state.unit} on board, ${state.mode === "A-1" ? "mostly smooth" : "mostly rough"} roads.`;
+    `${fmt(state.load.total)} ${state.unit} on board, ${state.mode === "A-1" ? "mostly smooth" : "mostly rough"} roads${bagText() ? `, with ${bagText()}` : ""}.`;
 
   $("official").replaceChildren(
     setting("Rear preload", rear.standard, rear, rear.page),
@@ -240,6 +256,7 @@ $("manual-link").href = model.manual.url;
 $("thumb-link").href = model.rearRuleOfThumb.url;
 // Browsers may restore form fields after a reload; start from a known state.
 $("load-form").reset();
+drawBike();
 updateLoad();
 updateCount();
 route(false);

@@ -30,6 +30,11 @@ test("passenger only counts when selected, and is then required", () => {
   assert.equal(load({ rider: "0" }).field, "rider");
   assert.equal(load({ rider: "80", luggage: "x" }).field, "luggage");
 });
+test("selected bags need a weight", () => {
+  assert.equal(load({ rider: "80", hasBags: true }).field, "luggage");
+  assert.equal(load({ rider: "80", hasBags: true, luggage: "0" }).field, "luggage");
+  assert.equal(load({ rider: "80", hasBags: true, luggage: "12" }).total, 92);
+});
 test("rule of thumb starts at the standard and stays in range", () => {
   const cases = [[1, 3], [60, 9], [75, 11], [84, 12], [100, 14], [150, 19], [193, 24], [500, 24]];
   for (const [kg, clicks] of cases) assert.equal(ruleOfThumbClicks(kg, m), clicks, `${kg} kg`);

@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Tracer 9 GT Suspension Setup</title>
 <meta name="description" content="Preload and damping mode for the 2021–2024 Yamaha Tracer 9 GT, with owner's manual page references. Free, offline, no account.">
-<meta name="theme-color" content="#14201d">
+<meta name="theme-color" content="#0a1a6b">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -36,6 +36,88 @@
     <p class="step">Step 1 of 2</p>
     <h1 tabindex="-1">What are you carrying?</h1>
     <form id="load-form" novalidate>
+      <div class="stage" id="stage-load">
+    <svg id="bike" class="bike" viewBox="0 0 640 412" role="img" aria-labelledby="bike-title">
+      <title id="bike-title">Side view of a sport touring motorcycle</title>
+      <ellipse class="shadow" cx="325" cy="393" rx="292" ry="9"/>
+      <!-- wheels -->
+      <g id="wheel-rear" transform="translate(125 307)">
+        <circle class="tyre" r="70"/><circle class="rim" r="54"/>
+        <path class="spokes" d="M0 0L12-53M0 0L-12-53M0 0L54-5M0 0L47-28M0 0L38 39M0 0L17 51M0 0L-17 51M0 0L-38 39M0 0L-47-28M0 0L-54-5"/>
+        <circle class="disc" r="25"/><circle class="hub" r="12"/>
+      </g>
+      <g transform="translate(530 309)">
+        <circle class="tyre" r="69"/><circle class="rim" r="54"/>
+        <path class="spokes" d="M0 0L12-53M0 0L-12-53M0 0L54-5M0 0L47-28M0 0L38 39M0 0L17 51M0 0L-17 51M0 0L-38 39M0 0L-47-28M0 0L-54-5"/>
+        <circle class="disc" r="36"/><circle class="hub" r="11"/>
+      </g>
+      <!-- plate holder and rear mudguard -->
+      <path class="line dark-line" d="M92 164L52 214L44 246"/>
+      <path class="black" d="M34 216l17 4-9 36-16-4z"/>
+      <!-- fork, front mudguard, brake caliper -->
+      <path class="fork-low" d="M530 309L483 208"/>
+      <path class="fork-up" d="M486 214L434 103"/>
+      <path class="black" d="M446 276C454 236 486 215 524 217C545 218 560 223 571 231C552 228 540 229 526 231C494 235 470 252 462 280z"/>
+      <path class="metal" d="M498 270l15-7 13 29-14 8z"/>
+      <!-- engine -->
+      <path class="black" d="M424 196l19 6-14 88-20-4z"/>
+      <path class="engine" d="M300 214L402 198L415 262L391 326L276 328L256 292L262 250z"/>
+      <path class="engine-hi" d="M330 211l66-11 9 44-65 12z"/>
+      <path class="fins" d="M336 224l62-11M339 236l62-11M341 247l62-11"/>
+      <circle class="metal" cx="306" cy="290" r="28"/><circle class="engine" cx="306" cy="290" r="18"/>
+      <circle class="metal" cx="364" cy="284" r="22"/><circle class="engine" cx="364" cy="284" r="13"/>
+      <!-- exhaust -->
+      <path class="pipe" d="M404 250C424 268 420 318 388 338M392 254C410 274 404 316 374 338"/>
+      <path class="black" d="M232 332L392 330L376 354L246 356z"/><path class="pipe thin" d="M246 345L214 340"/>
+      <!-- swingarm and frame -->
+      <path class="metal" d="M272 262L286 296L262 304C220 288 180 292 139 315L118 318L113 299C160 270 214 254 272 262z"/>
+      <circle class="hub" cx="125" cy="307" r="9"/>
+      <path class="line dark-line" d="M302 188L112 158M262 246L150 170"/>
+      <path class="metal" d="M430 132L446 158L408 196L322 232L290 300L262 290L272 232L318 190z"/>
+      <circle class="engine" cx="276" cy="276" r="7"/>
+      <path class="line dark-line" d="M262 300l-14 16h-18M228 262l-22 8h-16"/>
+      <!-- tail, seats, tank -->
+      <path class="blue" d="M312 184L214 168L96 143L62 146L78 160L176 196L268 226L306 206z"/>
+      <path class="blue-dark" d="M268 226L176 196L78 160L190 184L306 206z"/>
+      <path class="red" d="M62 146l16 14 8-2-8-13z"/>
+      <path class="black" d="M92 143C98 133 112 131 128 133L206 143C214 145 218 151 220 158L282 163C296 164 306 160 316 152L314 186L214 170z"/>
+      <path class="line dark-line" d="M90 138C76 128 84 119 98 121L160 128"/>
+      <path class="blue" d="M308 186C308 150 332 114 370 105L420 109L436 142L398 190L330 198z"/>
+      <path class="blue-hi" d="M326 152C338 128 354 116 374 113L412 116L398 130C370 130 346 138 326 152z"/>
+      <!-- screen, fairing, lights -->
+      <path class="glass" d="M446 100L424 26C424 16 434 14 443 21C474 46 494 80 506 122z"/>
+      <path class="blue" d="M414 110L450 97L516 130L512 146L478 166L456 214L404 244L380 222L404 184L436 146z"/>
+      <path class="blue-dark" d="M404 244L456 214L478 166L450 178L424 212L380 222z"/>
+      <path class="black" d="M450 97L516 130L512 146L484 136L444 118z"/>
+      <path class="light" d="M486 125l26 9-2 9-20-7z"/>
+      <path class="silver-line" d="M412 176L444 144L470 140"/>
+      <!-- bar, hand guard, mirror -->
+      <path class="line dark-line" d="M434 104L408 84L392 88M424 92L414 60"/>
+      <path class="black" d="M392 80l26-2 28 4 6 14-24 4-34-8zM394 50l24-3 5 13-24 5z"/>
+      <!-- luggage: shown or hidden with classes on this svg -->
+      <g class="bag bag-tank">
+        <path class="case" d="M322 150C318 112 338 80 370 76C394 74 408 86 412 108L408 122C378 118 352 128 336 152C331 157 323 156 322 150z"/>
+        <path class="case-line" d="M326 134C340 108 370 96 408 103"/>
+      </g>
+      <g class="bag bag-top">
+        <path class="black" d="M64 124h96l-8 10H76z"/>
+        <path class="case" d="M46 122L38 84C38 66 48 54 66 52L138 50C156 52 166 64 168 82L166 122z"/>
+        <path class="case-line" d="M40 90H168"/><path class="red" d="M40 95h20v11H42z"/>
+      </g>
+      <g class="bag bag-side">
+        <path class="case" d="M48 184C50 172 58 166 70 166L196 172C208 173 214 180 213 192L206 256C204 268 196 275 184 275L82 272C68 271 60 264 57 252z"/>
+        <path class="case-line" d="M54 206L210 212"/><path class="case-shine" d="M72 178L190 183"/>
+        <path class="metal" d="M122 203h28v13h-28z"/>
+      </g>
+    </svg>
+      </div>
+      <fieldset class="bags">
+        <legend>Luggage on the bike</legend>
+        <label><input type="checkbox" id="bag-top"><span>Top case</span></label>
+        <label><input type="checkbox" id="bag-side"><span>Side cases</span></label>
+        <label><input type="checkbox" id="bag-tank"><span>Tank bag</span></label>
+        <label><input type="checkbox" id="bag-all"><span>Full luggage</span></label>
+      </fieldset>
       <fieldset class="segmented">
         <legend>Units</legend>
         <label><input type="radio" name="unit" value="kg" checked><span>kg</span></label>
@@ -48,7 +130,7 @@
       <label class="field" for="passenger" id="passenger-field" hidden>Passenger, including riding gear
         <span class="input"><input id="passenger" inputmode="decimal" autocomplete="off" aria-describedby="load-error"><i data-unit>kg</i></span>
       </label>
-      <label class="field" for="luggage">Luggage, cases and accessories
+      <label class="field" for="luggage">Total weight of luggage, cases and accessories
         <span class="input"><input id="luggage" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="load-error"><i data-unit>kg</i></span>
       </label>
       <p class="total">Total <output id="total"></output></p>
@@ -69,6 +151,7 @@
 
   <section id="result" hidden>
     <h1 tabindex="-1">Your setup</h1>
+    <div class="stage" id="stage-result"></div>
     <p class="lead" id="result-summary"></p>
 
     <article class="card">
