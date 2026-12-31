@@ -101,32 +101,36 @@ footer a, .small a { color: inherit; }
 .bike { display: block; width: 100%; height: auto; }
 .bike * { stroke-linejoin: round; stroke-linecap: round; }
 .shadow { fill: #0c1020; opacity: .22; }
-.tyre { fill: none; stroke: #15171d; stroke-width: 26; }
-.rim { fill: none; stroke: #1c3be0; stroke-width: 7; }
-.spokes { stroke: #1c3be0; stroke-width: 5; }
-.disc { fill: none; stroke: #8b93a6; stroke-width: 6; }
-.hub { fill: #2a2e3a; }
-.black { fill: #1a1d26; }
-.engine { fill: #2b303c; }
-.engine-hi { fill: #3b4250; }
-.fins { stroke: #1a1d26; stroke-width: 3; }
-.metal { fill: #98a1b3; }
-.pipe { fill: none; stroke: #7d8596; stroke-width: 9; }
-.pipe.thin { stroke-width: 12; }
-.fork-low { stroke: #2b303c; stroke-width: 12; }
-.fork-up { stroke: #c0a052; stroke-width: 15; }
-.line { fill: none; stroke-width: 7; }
-.dark-line { stroke: #1a1d26; }
-.silver-line { fill: none; stroke: #dfe5f5; stroke-width: 4; }
-.blue { fill: #1c3be0; }
-.blue-dark { fill: #10207f; }
-.blue-hi { fill: #5674ff; }
+.k0 { fill: #0d0f14; } .k1 { fill: #1b1e26; } .k2 { fill: #292d38; } .k3 { fill: #3e4452; }
+.k-line { fill: none; stroke: #15181f; }
+.w4 { stroke-width: 4; } .w6 { stroke-width: 6; } .w8 { stroke-width: 8; } .w10 { stroke-width: 10; } .w14 { stroke-width: 14; }
+.tyre { fill: none; stroke: #14161c; stroke-width: 26; }
+.tread { fill: none; stroke: #2c303a; stroke-width: 2; }
+.rim { fill: none; stroke: #b8975a; stroke-width: 7; }
+.spokes { fill: none; stroke: #a8874c; stroke-width: 5; }
+.disc { fill: none; stroke: #a9afbc; stroke-width: 9; }
+.disc-holes { fill: none; stroke: #6d7484; stroke-width: 3; stroke-dasharray: 1 7; }
+.carrier { fill: none; stroke: #8b7040; stroke-width: 4; }
+.steel { fill: #a4abb9; }
+.chrome { stroke: #d3d8e2; stroke-width: 10; }
+.gold-line { stroke: #c98d1c; stroke-width: 17; }
+.gold-shine { stroke: #f0bf57; stroke-width: 4; }
+.gold-stripe { fill: none; stroke: #c9a45c; stroke-width: 4; }
+.pipe { fill: none; stroke: #6e6153; stroke-width: 11; }
+.exhaust { fill: #8a7662; }
+.fins { stroke: #14161c; stroke-width: 3; }
+.ring { fill: none; stroke: #4c5363; stroke-width: 2; }
+.gloss { fill: #6b7387; opacity: .75; }
+.seat-line { fill: none; stroke: #3e4452; stroke-width: 2; }
 .red { fill: #d8261c; }
-.glass { fill: #6f86c9; opacity: .5; }
+.glass { fill: #8ea0c8; opacity: .45; }
+.glass-edge { fill: none; stroke: #6d7fa8; stroke-width: 2; }
 .light { fill: #f4f7ff; }
-.case { fill: #2f3543; stroke: #0f1118; stroke-width: 3; }
-.case-line { fill: none; stroke: #98a1b3; stroke-width: 4; }
-.case-shine { fill: none; stroke: #566076; stroke-width: 5; }
+.case { fill: #232731; stroke: #0b0d12; stroke-width: 2; }
+.case-lid { fill: #3a404e; }
+.case-line { fill: none; stroke: #7d8596; stroke-width: 2.5; }
+.case-shine { fill: none; stroke: #59617380; stroke-width: 5; }
+.rivets { fill: none; stroke: #b4bac7; stroke-width: 3; stroke-dasharray: .1 15; }
 .bag { opacity: 0; transform: translateY(-14px); transition: opacity .2s, transform .25s ease-out; }
 .has-top .bag-top, .has-side .bag-side, .has-tank .bag-tank { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .bag, .btn, .bags span { transition: none; } }

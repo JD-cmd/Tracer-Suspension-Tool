@@ -37,77 +37,91 @@
     <h1 tabindex="-1">What are you carrying?</h1>
     <form id="load-form" novalidate>
       <div class="stage" id="stage-load">
-    <svg id="bike" class="bike" viewBox="0 0 640 412" role="img" aria-labelledby="bike-title">
+    <svg id="bike" class="bike" viewBox="-30 0 670 412" role="img" aria-labelledby="bike-title">
       <title id="bike-title">Side view of a sport touring motorcycle</title>
-      <ellipse class="shadow" cx="325" cy="393" rx="292" ry="9"/>
-      <!-- wheels -->
-      <g id="wheel-rear" transform="translate(125 307)">
-        <circle class="tyre" r="70"/><circle class="rim" r="54"/>
-        <path class="spokes" d="M0 0L12-53M0 0L-12-53M0 0L54-5M0 0L47-28M0 0L38 39M0 0L17 51M0 0L-17 51M0 0L-38 39M0 0L-47-28M0 0L-54-5"/>
-        <circle class="disc" r="25"/><circle class="hub" r="12"/>
+      <ellipse class="shadow" cx="322" cy="392" rx="292" ry="8"/>
+      <g transform="translate(125 307)">
+        <circle class="tyre" r="70"/><circle class="tread" r="56"/><circle class="rim" r="52"/>
+        <path class="spokes" d="M1.5 -6.8L1.1 -51.0M1.5 -6.8L20.8 -46.6M7.0 -0.7L48.8 -14.7M7.0 -0.7L50.7 5.4M2.8 6.4L29.1 41.9M2.8 6.4L10.5 49.9M-5.3 4.6L-30.8 40.6M-5.3 4.6L-44.2 25.4M-6.0 -3.6L-48.2 -16.8M-6.0 -3.6L-37.8 -34.2"/>
+        <circle class="disc" r="24"/><circle class="disc-holes" r="24"/><circle class="carrier" r="11"/><circle class="k0" r="9"/>
       </g>
-      <g transform="translate(530 309)">
-        <circle class="tyre" r="69"/><circle class="rim" r="54"/>
-        <path class="spokes" d="M0 0L12-53M0 0L-12-53M0 0L54-5M0 0L47-28M0 0L38 39M0 0L17 51M0 0L-17 51M0 0L-38 39M0 0L-47-28M0 0L-54-5"/>
-        <circle class="disc" r="36"/><circle class="hub" r="11"/>
+      <g transform="translate(530 307)">
+        <circle class="tyre" r="70"/><circle class="tread" r="56"/><circle class="rim" r="52"/>
+        <path class="spokes" d="M1.5 -6.8L1.1 -51.0M1.5 -6.8L20.8 -46.6M7.0 -0.7L48.8 -14.7M7.0 -0.7L50.7 5.4M2.8 6.4L29.1 41.9M2.8 6.4L10.5 49.9M-5.3 4.6L-30.8 40.6M-5.3 4.6L-44.2 25.4M-6.0 -3.6L-48.2 -16.8M-6.0 -3.6L-37.8 -34.2"/>
+        <circle class="disc" r="37"/><circle class="disc-holes" r="37"/><circle class="carrier" r="24"/><circle class="k0" r="9"/>
       </g>
-      <!-- plate holder and rear mudguard -->
-      <path class="line dark-line" d="M92 164L52 214L44 246"/>
-      <path class="black" d="M34 216l17 4-9 36-16-4z"/>
-      <!-- fork, front mudguard, brake caliper -->
-      <path class="fork-low" d="M530 309L483 208"/>
-      <path class="fork-up" d="M486 214L434 103"/>
-      <path class="black" d="M446 276C454 236 486 215 524 217C545 218 560 223 571 231C552 228 540 229 526 231C494 235 470 252 462 280z"/>
-      <path class="metal" d="M498 270l15-7 13 29-14 8z"/>
+      <!-- number plate holder, rear light -->
+      <path class="k1" d="M92 160L52 172L22 178L24 184L48 186L98 178z"/><path class="k0" d="M28 184L66 180L60 214L22 219z"/>
+      <path class="red" d="M44 164L74 156L78 164L48 172z"/>
+      <!-- radiator, fork, front mudguard, caliper -->
+      <path class="k0" d="M402 205L446 200L430 288L398 284z"/>
+      <path class="chrome" d="M494 229L516 277"/><path class="k-line w14" d="M514 274L530 307"/>
+      <path class="gold-line" d="M466 168L497 236"/><path class="gold-shine" d="M467 178L493 235"/>
+      <path class="k1" d="M424 282C432 246 456 222 492 215C522 210 552 213 576 224C560 226 546 228 536 232L534 262L520 280L506 252C478 248 456 258 446 284z"/>
+      <path class="k3" d="M446 240C462 226 488 219 520 218C500 223 470 230 446 240z"/>
+      <path class="k0" d="M489 278l16-9 14 25-14 12-14-6z"/><circle class="steel" cx="501" cy="284" r="4"/><circle class="steel" cx="508" cy="296" r="4"/>
+      <!-- exhaust under the engine -->
+      <path class="pipe" d="M394 264C410 292 396 326 352 336M382 268C396 292 382 318 348 330"/>
+      <path class="exhaust" d="M196 322L250 328L330 326L372 322C366 340 352 348 334 350L240 350L200 338z"/>
       <!-- engine -->
-      <path class="black" d="M424 196l19 6-14 88-20-4z"/>
-      <path class="engine" d="M300 214L402 198L415 262L391 326L276 328L256 292L262 250z"/>
-      <path class="engine-hi" d="M330 211l66-11 9 44-65 12z"/>
-      <path class="fins" d="M336 224l62-11M339 236l62-11M341 247l62-11"/>
-      <circle class="metal" cx="306" cy="290" r="28"/><circle class="engine" cx="306" cy="290" r="18"/>
-      <circle class="metal" cx="364" cy="284" r="22"/><circle class="engine" cx="364" cy="284" r="13"/>
-      <!-- exhaust -->
-      <path class="pipe" d="M404 250C424 268 420 318 388 338M392 254C410 274 404 316 374 338"/>
-      <path class="black" d="M232 332L392 330L376 354L246 356z"/><path class="pipe thin" d="M246 345L214 340"/>
-      <!-- swingarm and frame -->
-      <path class="metal" d="M272 262L286 296L262 304C220 288 180 292 139 315L118 318L113 299C160 270 214 254 272 262z"/>
-      <circle class="hub" cx="125" cy="307" r="9"/>
-      <path class="line dark-line" d="M302 188L112 158M262 246L150 170"/>
-      <path class="metal" d="M430 132L446 158L408 196L322 232L290 300L262 290L272 232L318 190z"/>
-      <circle class="engine" cx="276" cy="276" r="7"/>
-      <path class="line dark-line" d="M262 300l-14 16h-18M228 262l-22 8h-16"/>
-      <!-- tail, seats, tank -->
-      <path class="blue" d="M312 184L214 168L96 143L62 146L78 160L176 196L268 226L306 206z"/>
-      <path class="blue-dark" d="M268 226L176 196L78 160L190 184L306 206z"/>
-      <path class="red" d="M62 146l16 14 8-2-8-13z"/>
-      <path class="black" d="M92 143C98 133 112 131 128 133L206 143C214 145 218 151 220 158L282 163C296 164 306 160 316 152L314 186L214 170z"/>
-      <path class="line dark-line" d="M90 138C76 128 84 119 98 121L160 128"/>
-      <path class="blue" d="M308 186C308 150 332 114 370 105L420 109L436 142L398 190L330 198z"/>
-      <path class="blue-hi" d="M326 152C338 128 354 116 374 113L412 116L398 130C370 130 346 138 326 152z"/>
-      <!-- screen, fairing, lights -->
-      <path class="glass" d="M446 100L424 26C424 16 434 14 443 21C474 46 494 80 506 122z"/>
-      <path class="blue" d="M414 110L450 97L516 130L512 146L478 166L456 214L404 244L380 222L404 184L436 146z"/>
-      <path class="blue-dark" d="M404 244L456 214L478 166L450 178L424 212L380 222z"/>
-      <path class="black" d="M450 97L516 130L512 146L484 136L444 118z"/>
-      <path class="light" d="M486 125l26 9-2 9-20-7z"/>
-      <path class="silver-line" d="M412 176L444 144L470 140"/>
+      <path class="k1" d="M250 238L300 205L380 190L398 224L402 272L380 314L340 330L262 328L238 296z"/>
+      <path class="k2" d="M318 222L372 210L386 262L334 276z"/>
+      <path class="fins" d="M330 232l44-10M333 243l44-10M336 254l44-10"/>
+      <circle class="k3" cx="268" cy="278" r="29"/><circle class="k1" cx="268" cy="278" r="24"/><circle class="ring" cx="268" cy="278" r="14"/>
+      <circle class="k3" cx="324" cy="300" r="24"/><circle class="k1" cx="324" cy="300" r="19"/><circle class="ring" cx="324" cy="300" r="10"/>
+      <!-- swingarm, frame, subframe -->
+      <path class="k2" d="M236 262L250 292L214 306L138 318L114 318L112 298L160 282z"/><path class="k3" d="M120 299L164 285L232 268L236 274L166 292z"/>
+      <circle class="steel" cx="125" cy="307" r="7"/>
+      <path class="k-line w8" d="M134 176L212 262M170 188L222 246"/>
+      <path class="k2" d="M352 166L392 182L380 202L296 224L256 254L244 300L220 296L224 246L276 200z"/>
+      <path class="k3" d="M350 172L280 206L232 246L230 262L262 232L318 208z"/>
+      <!-- footrest plate, pegs, gear lever -->
+      <path class="steel" d="M196 262L212 270L226 296L238 312L228 318L212 304z"/><path class="k-line w6" d="M224 314l-20 6M200 266l-20 4"/>
+      <!-- tail, side panel, seats -->
+      <path class="k1" d="M58 126L68 118L206 156L262 146L300 168L276 200L220 208L178 196L144 178L64 142z"/>
+      <path class="k2" d="M144 178L178 196L220 208L276 200L288 184L210 188z"/>
+      <path class="steel" d="M50 142L60 137L118 159L112 168z"/>
+      <path class="k0" d="M62 124C74 113 96 113 122 114L172 116C186 118 192 126 196 138C204 152 222 154 238 146L262 134L270 152C252 166 222 172 200 168L150 150L72 134z"/>
+      <path class="seat-line" d="M78 120C100 116 140 118 170 121C182 123 187 132 191 142M206 160C226 162 244 156 260 146"/>
+      <path class="k-line w6" d="M56 128L44 116L112 112"/>
+      <!-- tank with matt knee panel -->
+      <path class="k1" d="M258 150C258 122 278 98 304 92L346 90L396 102L456 108L436 146L346 152L300 176L262 170z"/>
+      <path class="gloss" d="M276 116C286 102 300 96 316 96L352 98L392 110C356 110 316 112 292 126z"/>
+      <path class="k3" d="M260 138L304 142L346 152L366 184L322 196L282 180L262 170z"/>
+      <path class="k2" d="M264 143L302 147L340 156L354 180L322 189L286 175L266 166z"/>
+      <path class="k0" d="M296 88h38l4 5h-46z"/>
+      <!-- screen -->
+      <path class="glass" d="M382 10C388 4 400 4 408 8C418 30 428 42 446 56C474 72 500 78 524 94L480 92C466 74 450 62 432 52C408 40 390 30 382 10z"/>
+      <path class="glass-edge" d="M408 8C418 30 428 42 446 56C474 72 500 78 524 94"/>
+      <path class="k0" d="M430 74L454 62L486 88L470 104L436 104z"/>
+      <!-- fairing -->
+      <path class="k1" d="M424 106L468 98L484 86L526 92L538 136L490 166L446 206L412 268L388 252L366 208L346 152L396 142z"/>
+      <path class="k3" d="M346 152L396 142L424 106L456 104L512 128L537 134L520 148L452 146L400 152z"/>
+      <path class="k2" d="M366 208L352 160L400 152L416 188L398 254L388 252z"/>
+      <path class="k0" d="M500 154L528 142L514 158L494 170z"/>
+      <path class="k0" d="M486 96L510 97L530 126L506 118z"/><path class="light" d="M494 101L508 102L521 118L506 113z"/>
+      <path class="gold-stripe" d="M408 160L494 164"/>
       <!-- bar, hand guard, mirror -->
-      <path class="line dark-line" d="M434 104L408 84L392 88M424 92L414 60"/>
-      <path class="black" d="M392 80l26-2 28 4 6 14-24 4-34-8zM394 50l24-3 5 13-24 5z"/>
+      <path class="k-line w8" d="M432 102L396 82"/><path class="k-line w10" d="M312 73L356 78"/>
+      <path class="k1" d="M346 66L388 62L414 74L418 86L396 92L362 88L346 80z"/><path class="k3" d="M352 69L386 66L408 75L380 76z"/>
+      <path class="k-line w4" d="M366 64L354 42"/><path class="k1" d="M308 24C312 18 330 17 340 22C350 28 355 36 355 44L324 47C314 44 306 34 308 24z"/>
       <!-- luggage: shown or hidden with classes on this svg -->
       <g class="bag bag-tank">
-        <path class="case" d="M322 150C318 112 338 80 370 76C394 74 408 86 412 108L408 122C378 118 352 128 336 152C331 157 323 156 322 150z"/>
-        <path class="case-line" d="M326 134C340 108 370 96 408 103"/>
+        <path class="case" d="M272 118C268 92 280 68 304 62C326 58 346 66 352 90L350 98C320 94 298 104 284 120C280 124 273 124 272 118z"/>
+        <path class="case-line" d="M277 104C286 86 312 76 349 84"/>
       </g>
       <g class="bag bag-top">
-        <path class="black" d="M64 124h96l-8 10H76z"/>
-        <path class="case" d="M46 122L38 84C38 66 48 54 66 52L138 50C156 52 166 64 168 82L166 122z"/>
-        <path class="case-line" d="M40 90H168"/><path class="red" d="M40 95h20v11H42z"/>
+        <path class="k-line w6" d="M34 110H112"/>
+        <path class="case" d="M-6 34L8 24L94 24L120 38L124 92L108 108L12 108L-2 92z"/>
+        <path class="case-lid" d="M-6 34L8 24L94 24L120 38L121 48L-5 46z"/>
+        <path class="case-line" d="M-5 47L121 49"/><path class="case-shine" d="M66 60V92M112 62V86"/>
+        <path class="rivets" d="M4 56V88M56 56V88"/>
       </g>
       <g class="bag bag-side">
-        <path class="case" d="M48 184C50 172 58 166 70 166L196 172C208 173 214 180 213 192L206 256C204 268 196 275 184 275L82 272C68 271 60 264 57 252z"/>
-        <path class="case-line" d="M54 206L210 212"/><path class="case-shine" d="M72 178L190 183"/>
-        <path class="metal" d="M122 203h28v13h-28z"/>
+        <path class="case" d="M50 184L64 170L188 172L206 186L200 262L184 278L78 276L58 260z"/>
+        <path class="case-lid" d="M50 184L64 170L188 172L206 186L205 196L51 194z"/>
+        <path class="case-line" d="M51 195L205 197"/><path class="case-shine" d="M112 192h34v14h-34z"/>
+        <path class="rivets" d="M64 208L70 260M192 210L187 262"/>
       </g>
     </svg>
       </div>
