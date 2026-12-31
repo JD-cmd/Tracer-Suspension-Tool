@@ -96,41 +96,53 @@ footer { border-top: 1px solid var(--line); padding-top: 1.25rem; padding-bottom
 footer a, .small a { color: inherit; }
 
 /* ---------- Motorcycle drawing ---------- */
-.stage { background: linear-gradient(#dfe5f5, #f6f8fd 78%, #cfd6e8 78%, #e6eaf5); border-radius: .5rem; padding: .75rem .5rem .25rem; margin-bottom: 1.25rem; }
+.stage { background: radial-gradient(ellipse at 50% 35%, #fff, #dfe5f5 62%, #ccd5ea); border-radius: .5rem; padding: .75rem .5rem .25rem; margin-bottom: 1.25rem; }
 .stage:empty { display: none; }
 .bike { display: block; width: 100%; height: auto; }
 .bike * { stroke-linejoin: round; stroke-linecap: round; }
-.shadow { fill: #0c1020; opacity: .22; }
-.k0 { fill: #0d0f14; } .k1 { fill: #1b1e26; } .k2 { fill: #292d38; } .k3 { fill: #3e4452; }
+.k0 { fill: #0d0f14; } .k1 { fill: #1b1e26; } .k2 { fill: #292d38; }
 .k-line { fill: none; stroke: #15181f; }
-.w4 { stroke-width: 4; } .w6 { stroke-width: 6; } .w8 { stroke-width: 8; } .w10 { stroke-width: 10; } .w14 { stroke-width: 14; }
-.tyre { fill: none; stroke: #14161c; stroke-width: 26; }
-.tread { fill: none; stroke: #2c303a; stroke-width: 2; }
-.rim { fill: none; stroke: #b8975a; stroke-width: 7; }
-.spokes { fill: none; stroke: #a8874c; stroke-width: 5; }
-.disc { fill: none; stroke: #a9afbc; stroke-width: 9; }
-.disc-holes { fill: none; stroke: #6d7484; stroke-width: 3; stroke-dasharray: 1 7; }
-.carrier { fill: none; stroke: #8b7040; stroke-width: 4; }
-.steel { fill: #a4abb9; }
-.chrome { stroke: #d3d8e2; stroke-width: 10; }
-.gold-line { stroke: #c98d1c; stroke-width: 17; }
-.gold-shine { stroke: #f0bf57; stroke-width: 4; }
-.gold-stripe { fill: none; stroke: #c9a45c; stroke-width: 4; }
-.pipe { fill: none; stroke: #6e6153; stroke-width: 11; }
-.exhaust { fill: #8a7662; }
-.fins { stroke: #14161c; stroke-width: 3; }
-.ring { fill: none; stroke: #4c5363; stroke-width: 2; }
-.gloss { fill: #6b7387; opacity: .75; }
-.seat-line { fill: none; stroke: #3e4452; stroke-width: 2; }
-.red { fill: #d8261c; }
-.glass { fill: #8ea0c8; opacity: .45; }
-.glass-edge { fill: none; stroke: #6d7fa8; stroke-width: 2; }
-.light { fill: #f4f7ff; }
-.case { fill: #232731; stroke: #0b0d12; stroke-width: 2; }
-.case-lid { fill: #3a404e; }
-.case-line { fill: none; stroke: #7d8596; stroke-width: 2.5; }
-.case-shine { fill: none; stroke: #59617380; stroke-width: 5; }
-.rivets { fill: none; stroke: #b4bac7; stroke-width: 3; stroke-dasharray: .1 15; }
+.w4 { stroke-width: 4; } .w6 { stroke-width: 6; } .w8 { stroke-width: 8; } .w10 { stroke-width: 10; }
+.edge, .hi, .seam, .stitch, .slot, .vent, .grip, .grip-line, .fins, .fins-r, .hose, .tread, .tyre-line, .rim-edge, .spoke-hi, .disc-holes, .carrier,
+.chrome, .chrome-hi, .fork-ring, .pipe, .pipe-hi, .gloss-line, .gold-stripe, .glass-hi, .glass-edge, .led, .red-hi, .zip, .case-line, .handle, .rivets { fill: none; }
+.edge { stroke: #687082; stroke-width: 1.5; }
+.hi { stroke: #8a93a7; stroke-width: 1.6; }
+.seam { stroke: #08090c; stroke-width: 1.5; }
+.stitch { stroke: #6b7384; stroke-width: 1.2; stroke-dasharray: 2.5 3; }
+.slot { stroke: #3e4452; stroke-width: 3.5; }
+.vent { stroke: #08090c; stroke-width: 4; }
+.grip { stroke: #3b414e; stroke-width: 1.5; }
+.grip-line { stroke: #4b5262; stroke-width: 2; stroke-dasharray: 1 4; }
+.bolt { fill: #8d95a6; }
+.tread { stroke: #050608; stroke-width: 2; }
+.tyre-line { stroke: #3a3f4a; stroke-width: 1; }
+.rim-edge { stroke: #6d5429; stroke-width: 1; }
+.spoke-hi { stroke: #f0dcae; stroke-width: 1.2; }
+.disc-holes { stroke: #4b5262; stroke-width: 2.4; }
+.carrier { stroke: #7d6334; stroke-width: 4; }
+.steel { fill: #b1b8c6; }
+.chrome { stroke: #aab1c0; stroke-width: 11; }
+.chrome-hi { stroke: #f7f9fd; stroke-width: 3; }
+.fork-ring { stroke: #7d500a; stroke-width: 1.8; }
+.hose { stroke: #08090c; stroke-width: 3; }
+.pipe { stroke: #67594a; stroke-width: 11; }
+.pipe-hi { stroke: #a58d74; stroke-width: 2; }
+.fins { stroke: #0d0f14; stroke-width: 3; }
+.fins-r { stroke: #343a46; stroke-width: 1.5; }
+.gloss { fill: #aab6d2; opacity: .5; }
+.gloss-line { stroke: #8e9ab6; stroke-width: 2; opacity: .55; }
+.gold-stripe { stroke: #d6b068; stroke-width: 3.5; }
+.red { fill: #c9221a; } .red-hi { stroke: #ff8a7d; stroke-width: 2; }
+.amber { fill: #e79a2c; }
+.glass-edge { stroke: #6d7fa8; stroke-width: 1.8; }
+.glass-hi { stroke: #fff; stroke-width: 2.5; opacity: .75; }
+.screen { fill: #6f8fe8; }
+.light { fill: #f4f7ff; } .led { stroke: #cfdcff; stroke-width: 1.8; }
+.case-edge { stroke: #0b0d12; stroke-width: 1.8; }
+.case-line { stroke: #9098a9; stroke-width: 2; }
+.zip { stroke: #7d8596; stroke-width: 2; stroke-dasharray: 2 2.5; }
+.handle { stroke: #596173; stroke-width: 6; }
+.rivets { stroke: #cfd4de; stroke-width: 3; }
 .bag { opacity: 0; transform: translateY(-14px); transition: opacity .2s, transform .25s ease-out; }
 .has-top .bag-top, .has-side .bag-side, .has-tank .bag-tank { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .bag, .btn, .bags span { transition: none; } }
